@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound v2 — Black Friday 2026 deal finder</title>
+<meta name="description" content="78 real Black Friday deals, each checked live on 28 Nov 2026 at its store, with sale price, usual price, discount, verdict and store link.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">DealHound <span class="brand-v2">v2</span></a>
+    <p class="tagline">Black Friday 2026 — real deals, checked today, with the receipt to prove it.</p>
+  </div>
+</header>
+
+<section class="stats" id="stats" aria-label="Board summary"></section>
+
+<section class="filters" aria-label="Search and filters">
+  <label class="filter-field filter-search">
+    <span class="filter-label">Search</span>
+    <input id="q" type="search" placeholder="Search a product, e.g. AirPods" autocomplete="off">
+  </label>
+  <label class="filter-field">
+    <span class="filter-label">Category</span>
+    <select id="category"></select>
+  </label>
+  <label class="filter-field">
+    <span class="filter-label">Store</span>
+    <select id="store"></select>
+  </label>
+  <label class="filter-field">
+    <span class="filter-label">Min. discount</span>
+    <select id="minDiscount">
+      <option value="0">Any discount</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+      <option value="60">60% off or more</option>
+    </select>
+  </label>
+  <label class="filter-field">
+    <span class="filter-label">Sort by</span>
+    <select id="sort">
+      <option value="discount">Best discount first</option>
+      <option value="saving">Biggest saving first</option>
+      <option value="price">Lowest price first</option>
+      <option value="verdict">True lows first</option>
+    </select>
+  </label>
+  <button id="resetFilters" type="button">Clear filters</button>
+</section>
+
+<p class="result-line" id="resultLine" aria-live="polite"></p>
+
+<main id="app"></main>
+
+<footer class="foot">
+  <p>Every price on this page was checked on <strong>28 Nov 2026</strong> at the store named, or in the deals source named on each deal. Prices move and stock runs out — open the store link to confirm before you buy.</p>
+  <p>DealHound v2 is an independent deal board. It is not affiliated with any store named here; store names belong to their owners.</p>
+</footer>
+</body>
+</html>
